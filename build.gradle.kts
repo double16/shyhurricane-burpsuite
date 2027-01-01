@@ -2,7 +2,7 @@ plugins {
     id("java")
     jacoco
     id("com.gradleup.shadow") version "9.6.1"
-    id("com.diffplug.spotless") version "8.11.0"
+    id("com.diffplug.spotless") version "8.12.0"
     id("io.github.ben-manes.versions") version "0.67.0"
 }
 
